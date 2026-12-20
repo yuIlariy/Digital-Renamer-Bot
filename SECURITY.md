@@ -2,20 +2,21 @@
 
 ## Supported Versions
 
-Use this section to tell people about which versions of your project are
-currently being supported with security updates.
+Only the latest commit on `main` receives security fixes.
 
-| Version | Supported          |
-| ------- | ------------------ |
-| 5.1.x   | :white_check_mark: |
-| 5.0.x   | :x:                |
-| 4.0.x   | :white_check_mark: |
-| < 4.0   | :x:                |
+| Version        | Supported          |
+| -------------- | ------------------ |
+| main (latest)  | :white_check_mark: |
+| older commits  | :x:                |
 
 ## Reporting a Vulnerability
 
-Use this section to tell people how to report a vulnerability.
+Please report vulnerabilities **privately** — do not open a public issue.
 
-Tell them where to go, how often they can expect to get an update on a
-reported vulnerability, what to expect if the vulnerability is accepted or
-declined, etc.
+- Telegram: [@xspes](https://t.me/xspes)
+- Or contact the repository owner directly on Telegram.
+
+You can expect an initial response within **48 hours**. If the report is
+confirmed, a fix will be pushed to `main`; if it is declined, you will get a
+short explanation of why. We kindly ask for a reasonable disclosure window
+before any public mention so users can update.
